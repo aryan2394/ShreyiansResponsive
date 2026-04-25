@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+.nav{
+height: 50px;
+width: 100%;
+/* background-color: red; */
+border-bottom: 2px solid #dadada;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 4vw;
+}
+.nav h2{
+    font-size: 2vw;
+    font-weight: 700;
+}
+.nav h4{
+    font-size: 1vw;
+}
+.nav i{
+    font-size: 1.2vw;
+    font-weight: 800;
+    display: none;
+}
+.nav-part2{
+    display: flex;
+    align-items: center;
+    gap:4vw;
+}
+.nav-part2 button{
+    font-size: 1.2vw;
+    padding: 1vw 2vw;
+    background-color: #FF735C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+}
+.content{
+    height: calc(100% - 50px);
+    width: 100%;
+    /* background-color: burlywood; */
+    display: flex;
+    position: relative;
+}
+.left{
+    height: 100%;
+    width: 55%;
+    
+    padding: 5vw 4vw;
+}
+.left h1{
+    font-size: 4vw;
+    line-height: 4.4vw;
+}
+.left h1 span{
+    color: #FF735C;
+}
+.left p{
+    font-size: 1vw;
+    font-weight: 500;
+    width: 80%;
+    margin-top: 2vw;
+    margin-bottom: 2vw;
+}
+.left button{
+    font-size: 1.2vw;
+    padding: 1vw 2vw;
+    background-color: #FF735C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: 700;
+}
+.right{
+    height: 100%;
+    width: 45%;
+    /* background-color: royalblue; */
+
+}
+.right img{
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width:600px)
+{
+    .nav{
+        padding: 0 5vw;
+        height: 40px;
+    }
+    .nav h2{
+        font-size: 6vw;
+    }
+    .nav h4{
+        font-size: 4vw;
+        display: none;
+    }
+    .nav i{
+        display: block;
+        font-size: 4.5vw;
+    }
+    .nav button{
+        display: none;
+    }
+    .content{
+        height: calc(100% - 40px);
+        /* height: auto; */
+        flex-direction: column;
+    }
+    .left{
+        height: 45%;
+        /* height: auto; */
+        width: 100%;
+        padding: 4vw 6vw;
+    }
+    .right{
+         height: 55%;
+         /* height: auto; */
+        width: 100%;
+    }
+    .left h1{
+        font-size: 9vw;
+        line-height: 10vw;
+    }
+    .left p{
+        font-size: 4vw;
+        width: 90%;
+        margin-top: 7vw;
+        margin-bottom: 6vw;
+    }
+    .left button{
+        padding: 3vw 6vw;
+        font-size: 4vw;
+        border-radius: 3px;
+    }
+}

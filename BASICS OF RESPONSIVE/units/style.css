@@ -1,0 +1,10 @@
+#box{
+    height:300px;
+    width: 300px;
+    background-color: crimson;
+}
+#inner{
+    height: 30vh;
+    width: 60vw;
+    background-color: royalblue;
+}
